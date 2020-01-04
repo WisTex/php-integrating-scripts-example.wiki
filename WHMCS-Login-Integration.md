@@ -52,7 +52,7 @@ If you want to access WHMCS's database subsystem, you need to include the follow
 
 Refer to the documentation at [Interacting with the Database](https://developers.whmcs.com/advanced/db-interaction/) at WHMCS for details on how to use this. This line of code is not necessary if you are only seeing if a user is logged in or not.
 
-WHMCS used Laravel to interact with the database.
+WHMCS uses Laravel to interact with the database.
 
 ### Use with Pic&eacute;
 
