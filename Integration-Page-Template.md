@@ -33,7 +33,7 @@ This code should work for the following versions:
 
 * 1.0 and higher
 
-### Restrictions & Pitfalls
+## Restrictions & Pitfalls
 
 The code may not work as expected unless:
 
@@ -41,11 +41,11 @@ The code may not work as expected unless:
 * The custom page must be located in the main directory or a subdirectory.
 * The custom page must be located in a specific directory, which is:
 
-### Additional Notes
+## Additional Notes
 
 Add any additional notes about the integration here, if any.
 
-### Resources
+## Resources
 
 Links to additional resources.
 
