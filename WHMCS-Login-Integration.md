@@ -6,7 +6,13 @@ WHCMS is a billing and support system that is frequently used for web hosting an
 * License: Proprietary
 * Type: Premium
 
-## Login System Integration
+# Login System Integration
+
+## Method 1: Page Completely Integrated with WHMCS
+
+* See documentation [Creating Pages](https://developers.whmcs.com/advanced/creating-pages/) at WHMCS.
+
+## Method 2: Only Access Logged in User Information
 
 If you include the following code in your custom PHP page, you will have access to the variables related to this script's login and user management system.
 
