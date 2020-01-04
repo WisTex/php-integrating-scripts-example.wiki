@@ -35,3 +35,9 @@ The code may not work as expected unless:
 ### Additional Notes
 
 Add any additional notes about the integration here, if any.
+
+### Resources
+
+Links to additional resources.
+
+* URL or hyperlink
