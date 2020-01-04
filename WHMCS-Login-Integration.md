@@ -43,6 +43,15 @@ This will give you access to the following variables:
     (Other variables are available.)
     */
 
+### Additional Integration
+
+If you want to access WHMCS's database subsystem, you need to include the following code after the above code.
+
+    // uses WHMCS's connection to the database, initialized in member-check.php
+    use WHMCS\Database\Capsule;
+
+Refer to the documentation at [Interacting with the Database](https://developers.whmcs.com/advanced/db-interaction/) at WHMCS for details on how to use this. Not necessary if you are only seeing if a user is logged in or not.
+
 ### Use with Pic&eacute;
 
 Since Pic&eacute; is designed for stand-alone pages, using method 3 above is the easiest way to integrate with WHMCS.
