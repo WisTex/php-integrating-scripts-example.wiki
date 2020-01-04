@@ -54,4 +54,5 @@ See the resources below for more information.
 Links to additional resources.
 
 * [Creating Pages (in WHMCS)](https://developers.whmcs.com/advanced/creating-pages/)
+* [Interacting with the Database (WHMCS)](https://developers.whmcs.com/advanced/db-interaction/)
 * [WHMCS-Admin-Verification (on GitHub)](https://github.com/jwieder/WHMCS-Admin-Verification)
