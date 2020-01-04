@@ -54,6 +54,8 @@ Refer to the documentation at [Interacting with the Database](https://developers
 
 WHMCS uses [Laravel](https://laravel.com/docs/5.2/queries) to interact with the database.
 
+You do not have to use this method to interact with the database, but WHMCS provides a seamless way to do so.
+
 ### Use with Pic&eacute;
 
 Since Pic&eacute; is designed for stand-alone pages, using method 3 above is the easiest way to integrate with WHMCS.
