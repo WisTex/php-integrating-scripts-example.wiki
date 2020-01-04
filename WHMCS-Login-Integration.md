@@ -1,0 +1,56 @@
+# WHMCS
+
+WHCMS is a billing and support system that is frequently used for web hosting and software licensing. It is flexible enough to be used for supporting and selling other types of products and services.
+
+* https://www.whmcs.com/
+* License: Proprietary
+* Type: Premium
+
+## Login System Integration
+
+If you include the following code in your custom PHP page, you will have access to the variables related to this script's login and user management system.
+
+    <?php
+    // preset variable to false in case WHMCS member check does not work.
+    $loggedin = false;
+    // check to see if user is logged into WHMCS
+    require("../activeuser.php");
+    ?>
+
+_Note: This assumes your module is located in a subdirectory of WHMCS. You may have to change the path if this is not the case._
+
+This will give you access to the following variables:
+
+    /* Available Variables
+    $loggedin (boolean) - is a user logged in? true or false?
+    $userid (integer) - the user's unique ID number
+    (Other variables are available.)
+    */
+
+### Version Notes
+
+This code should work for the following versions:
+
+* 7.0 and higher
+* Not tested with earlier versions.
+
+## Restrictions & Pitfalls
+
+The code may not work as expected unless:
+
+* The custom page must be located on the same domain name.
+* Ideally, the custom page should be located in the main directory or a subdirectory of WHMCS.
+
+## Additional Notes
+
+To have full access to WHMCS's variables and subsystems (including being able to access WHMCS's database), it is recommended that the custom pages be located in the WHMCS directory or one of its subdirectories. 
+
+WHMCS recommends that you create a plugin instead of creating a custom page.
+
+See the resources below for more information.
+
+## Resources
+
+Links to additional resources.
+
+* [Creating Pages (in WHMCS)](https://developers.whmcs.com/advanced/creating-pages/)
