@@ -4,7 +4,7 @@ Here is a growing list of snippets and instructions on how to integrate custom P
 
 ### Contributing to this list
 
-You can contribute to this list by adding wiki pages. Please use the following template to create your page.
+You can contribute to this list by adding wiki pages. Please use the following template to create your page. Then link to it here.
 
 * [[Integration Page Template]]
 
