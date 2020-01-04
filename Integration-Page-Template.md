@@ -4,7 +4,7 @@ Replace this text with a summary of what the script does. _Update everything bel
 
 * URL to Script's home page
 * License: Proprietary, GPLv3, MIT, etc.
-* Cost: Premium, Freemium, Free
+* Type: Premium, Freemium, Free
 
 ## Login System Integration
 
