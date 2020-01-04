@@ -10,7 +10,12 @@ You can contribute to this list by adding wiki pages. Please use the following t
 
 ## Popular Scripts
 
+### Billing Systems
+
 * [[WHMCS Login Integration]]
+
+### Forum Software
+
 * [[phpBB Login Integration]]
 * [[Simple Machines Forum Login Integration]]
 
