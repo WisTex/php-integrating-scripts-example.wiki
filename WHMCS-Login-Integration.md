@@ -8,11 +8,15 @@ WHCMS is a billing and support system that is frequently used for web hosting an
 
 ## Login System Integration
 
-### Method 1: Page Completely Integrated with WHMCS
+### Method 1: Create an Addon Module for WHMCS
+
+* See documentation * [Addon Modules](https://developers.whmcs.com/addon-modules/) at WHMCS.
+
+### Method 2: Page Completely Integrated with WHMCS
 
 * See documentation [Creating Pages](https://developers.whmcs.com/advanced/creating-pages/) at WHMCS.
 
-### Method 2: Only Access Logged in User Information
+### Method 3: Only Access Logged in User Information
 
 If you include the following code in your custom PHP page, you will have access to the variables related to this script's login and user management system.
 
@@ -35,7 +39,7 @@ This will give you access to the following variables:
 
 ### Use with Pic&eacute;
 
-Since Pic&eacute; is designed for stand-alone pages, using method 2 above is the easiest way to integrate with WHMCS.
+Since Pic&eacute; is designed for stand-alone pages, using method 3 above is the easiest way to integrate with WHMCS.
 
 To use this with Pic&eacute;, refer to the following instructions:
 
@@ -60,7 +64,7 @@ The code may not work as expected unless:
 
 To have full access to WHMCS's variables and subsystems (including being able to access WHMCS's database), it is recommended that the custom pages be located in the WHMCS directory or one of its subdirectories. 
 
-WHMCS recommends that you create a plugin instead of creating a custom page. WHMCS also provides an API that you can use.
+WHMCS recommends that you create an "Addon Module" instead of creating a custom page. WHMCS also provides an API that you can use.
 
 See the resources below for more information.
 
@@ -70,5 +74,6 @@ Links to additional resources.
 
 * [Creating Pages (in WHMCS)](https://developers.whmcs.com/advanced/creating-pages/)
 * [Interacting with the Database (WHMCS)](https://developers.whmcs.com/advanced/db-interaction/)
+* [Addon Modules (in WHMCS)](https://developers.whmcs.com/addon-modules/)
 * [WHMCS Developer Documentation](https://developers.whmcs.com/)
 * [WHMCS-Admin-Verification (on GitHub)](https://github.com/jwieder/WHMCS-Admin-Verification)
