@@ -24,6 +24,12 @@ This will give you access to the following variables:
     $isadmin (boolean) - is the user an administrator? true or false?
     */
 
+### Version Notes
+
+This code should work for the following versions:
+
+* 1.0 and higher
+
 ### Restrictions & Pitfalls
 
 The code may not work as expected unless:
