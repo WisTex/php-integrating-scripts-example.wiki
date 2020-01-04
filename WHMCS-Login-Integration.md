@@ -40,6 +40,7 @@ The code may not work as expected unless:
 
 * The custom page must be located on the same domain name.
 * Ideally, the custom page should be located in the main directory or a subdirectory of WHMCS.
+* This manages client logins to the client area,  not admin logins to the backend.
 
 ## Additional Notes
 
@@ -55,4 +56,5 @@ Links to additional resources.
 
 * [Creating Pages (in WHMCS)](https://developers.whmcs.com/advanced/creating-pages/)
 * [Interacting with the Database (WHMCS)](https://developers.whmcs.com/advanced/db-interaction/)
+8 [WHMCS Developer Documentation](https://developers.whmcs.com/)
 * [WHMCS-Admin-Verification (on GitHub)](https://github.com/jwieder/WHMCS-Admin-Verification)
