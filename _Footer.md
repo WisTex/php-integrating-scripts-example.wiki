@@ -1,0 +1,1 @@
+Copyright &copy; 2020 WisTex. Licensed under the [MIT License](https://github.com/WisTex/php-integrating-scripts-example/blob/master/LICENSE).
