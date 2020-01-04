@@ -27,6 +27,12 @@ This will give you access to the following variables:
     (Other variables are available.)
     */
 
+### Use with Pic&eacute;
+
+To use this with Pic&eacute;, refer to the following instructions:
+
+* [[Login Integration Location]]
+
 ### Version Notes
 
 This code should work for the following versions:
@@ -56,5 +62,5 @@ Links to additional resources.
 
 * [Creating Pages (in WHMCS)](https://developers.whmcs.com/advanced/creating-pages/)
 * [Interacting with the Database (WHMCS)](https://developers.whmcs.com/advanced/db-interaction/)
-8 [WHMCS Developer Documentation](https://developers.whmcs.com/)
+* [WHMCS Developer Documentation](https://developers.whmcs.com/)
 * [WHMCS-Admin-Verification (on GitHub)](https://github.com/jwieder/WHMCS-Admin-Verification)
