@@ -14,13 +14,13 @@ If you want full integration with WHMCS, WHMCS recommends that you create an Add
 
 * See documentation [Addon Modules](https://developers.whmcs.com/addon-modules/) at WHMCS.
 
-### Method 2: Page Completely Integrated with WHMCS
+### Method 2: Page Completely Integrated with WHMCS (including Theme)
 
 Alternatively, if you do not want to go the module route, you can get access to WHMCS's subsystems by creating a page within WHMCS.
 
 * See documentation [Creating Pages](https://developers.whmcs.com/advanced/creating-pages/) at WHMCS.
 
-### Method 3: Only Access Logged in User Information
+### Method 3: Only Access Logged in User Information & Database
 
 If you only want to see if someone is logged in, then method 3 is simplest. It still gives you access to WHMCS subsystems, if you add some additional code.
 
