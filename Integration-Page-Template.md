@@ -15,6 +15,8 @@ If you include the following code in your custom PHP page, you will have access 
     include '/path/to/members.php';
     ?>
 
+_Note: you may have to change the path._
+
 This will give you access to the following variables:
 
     /* Available Variables
