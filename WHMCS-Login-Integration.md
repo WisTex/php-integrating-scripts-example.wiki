@@ -6,13 +6,13 @@ WHCMS is a billing and support system that is frequently used for web hosting an
 * License: Proprietary
 * Type: Premium
 
-# Login System Integration
+## Login System Integration
 
-## Method 1: Page Completely Integrated with WHMCS
+### Method 1: Page Completely Integrated with WHMCS
 
 * See documentation [Creating Pages](https://developers.whmcs.com/advanced/creating-pages/) at WHMCS.
 
-## Method 2: Only Access Logged in User Information
+### Method 2: Only Access Logged in User Information
 
 If you include the following code in your custom PHP page, you will have access to the variables related to this script's login and user management system.
 
@@ -34,6 +34,8 @@ This will give you access to the following variables:
     */
 
 ### Use with Pic&eacute;
+
+Since Pic&eacute; is designed for stand-alone pages, using method 2 above is the easiest way to integrate with WHMCS.
 
 To use this with Pic&eacute;, refer to the following instructions:
 
