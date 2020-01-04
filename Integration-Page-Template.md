@@ -27,6 +27,12 @@ This will give you access to the following variables:
     $isadmin (boolean) - is the user an administrator? true or false?
     */
 
+### Use with Pic&eacute;
+
+To use this with Pic&eacute;, refer to the following instructions:
+
+* [[Login Integration Location]]
+
 ### Version Notes
 
 This code should work for the following versions:
