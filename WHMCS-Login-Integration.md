@@ -22,7 +22,7 @@ Alternatively, if you do not want to go the module route, you can get access to 
 
 ### Method 3: Only Access Logged in User Information & Database
 
-If you only want to see if someone is logged in, then method 3 is simplest. It still gives you access to WHMCS subsystems, if you add some additional code.
+If you don't want to use the installed WHMCS theme for your pages and only want to see if someone is logged in, then method 3 is simplest. It still gives you access to WHMCS database subsystems, if you add some additional code (provided below).
 
 If you include the following code in your custom PHP page, you will have access to the variables related to this script's login and user management system.
 
@@ -52,7 +52,7 @@ If you want to access WHMCS's database subsystem, you need to include the follow
 
 Refer to the documentation at [Interacting with the Database](https://developers.whmcs.com/advanced/db-interaction/) at WHMCS for details on how to use this. This line of code is not necessary if you are only seeing if a user is logged in or not.
 
-WHMCS uses Laravel to interact with the database.
+WHMCS uses [Laravel](https://laravel.com/docs/5.2/queries) to interact with the database.
 
 ### Use with Pic&eacute;
 
