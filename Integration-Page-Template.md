@@ -11,7 +11,7 @@ Replace this text with a summary of what the script does. _Update everything bel
 If you include the following code in your custom PHP page, you will have access to the variables related to this script's login and user management system.
 
     <?php
-    // replace this with the appropriate code
+    // check if users are logged in
     include '/path/to/members.php';
     ?>
 
