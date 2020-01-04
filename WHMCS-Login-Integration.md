@@ -45,7 +45,7 @@ The code may not work as expected unless:
 
 To have full access to WHMCS's variables and subsystems (including being able to access WHMCS's database), it is recommended that the custom pages be located in the WHMCS directory or one of its subdirectories. 
 
-WHMCS recommends that you create a plugin instead of creating a custom page.
+WHMCS recommends that you create a plugin instead of creating a custom page. WHMCS also provides an API that you can use.
 
 See the resources below for more information.
 
@@ -54,3 +54,4 @@ See the resources below for more information.
 Links to additional resources.
 
 * [Creating Pages (in WHMCS)](https://developers.whmcs.com/advanced/creating-pages/)
+* [WHMCS-Admin-Verification (on GitHub)](https://github.com/jwieder/WHMCS-Admin-Verification)
