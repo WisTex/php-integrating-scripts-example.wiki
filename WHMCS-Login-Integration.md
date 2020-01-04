@@ -10,13 +10,19 @@ WHCMS is a billing and support system that is frequently used for web hosting an
 
 ### Method 1: Create an Addon Module for WHMCS
 
+If you want full integration with WHMCS, WHMCS recommends that you create an Addon Module. Major benefits of doing it this way is it is easy to distribute, install and update.
+
 * See documentation [Addon Modules](https://developers.whmcs.com/addon-modules/) at WHMCS.
 
 ### Method 2: Page Completely Integrated with WHMCS
 
+Alternatively, if you do not want to go the module route, you can get access to WHMCS's subsystems by creating a page within WHMCS.
+
 * See documentation [Creating Pages](https://developers.whmcs.com/advanced/creating-pages/) at WHMCS.
 
 ### Method 3: Only Access Logged in User Information
+
+If you only want to see if someone is logged in, then method 3 is simplest. It still gives you access to WHMCS subsystems, if you add some additional code.
 
 If you include the following code in your custom PHP page, you will have access to the variables related to this script's login and user management system.
 
