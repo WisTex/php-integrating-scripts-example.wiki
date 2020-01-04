@@ -43,7 +43,7 @@ This will give you access to the following variables:
     (Other variables are available.)
     */
 
-### Additional Integration
+#### Additional Integration
 
 If you want to access WHMCS's database subsystem, you need to include the following code after the above code.
 
