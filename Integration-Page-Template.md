@@ -21,7 +21,7 @@ This will give you access to the following variables:
     $userid (integer) - the user's unique ID number
     $username (string) - the user's username
     $userlevel (integer) - user's permission level
-    $isadmin (boolean) - is  the user an administrator? true or false?
+    $isadmin (boolean) - is the user an administrator? true or false?
     */
 
 ### Restrictions & Pitfalls
