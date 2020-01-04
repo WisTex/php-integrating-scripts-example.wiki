@@ -52,6 +52,8 @@ If you want to access WHMCS's database subsystem, you need to include the follow
 
 Refer to the documentation at [Interacting with the Database](https://developers.whmcs.com/advanced/db-interaction/) at WHMCS for details on how to use this. The line of code is not necessary if you are only seeing if a user is logged in or not.
 
+WHMCS used Laravel to interact with the database.
+
 ### Use with Pic&eacute;
 
 Since Pic&eacute; is designed for stand-alone pages, using method 3 above is the easiest way to integrate with WHMCS.
@@ -89,6 +91,7 @@ Links to additional resources.
 
 * [Creating Pages (in WHMCS)](https://developers.whmcs.com/advanced/creating-pages/)
 * [Interacting with the Database (WHMCS)](https://developers.whmcs.com/advanced/db-interaction/)
+* [Laravel’s Query Documentation](https://laravel.com/docs/5.2/queries)
 * [Addon Modules (in WHMCS)](https://developers.whmcs.com/addon-modules/)
 * [WHMCS Developer Documentation](https://developers.whmcs.com/)
 * [WHMCS-Admin-Verification (on GitHub)](https://github.com/jwieder/WHMCS-Admin-Verification)
