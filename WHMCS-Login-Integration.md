@@ -10,7 +10,7 @@ WHCMS is a billing and support system that is frequently used for web hosting an
 
 ### Method 1: Create an Addon Module for WHMCS
 
-* See documentation * [Addon Modules](https://developers.whmcs.com/addon-modules/) at WHMCS.
+* See documentation [Addon Modules](https://developers.whmcs.com/addon-modules/) at WHMCS.
 
 ### Method 2: Page Completely Integrated with WHMCS
 
