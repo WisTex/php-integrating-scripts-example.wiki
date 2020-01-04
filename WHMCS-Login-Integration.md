@@ -50,7 +50,7 @@ If you want to access WHMCS's database subsystem, you need to include the follow
     // uses WHMCS's connection to the database, initialized in activeuser.php
     use WHMCS\Database\Capsule;
 
-Refer to the documentation at [Interacting with the Database](https://developers.whmcs.com/advanced/db-interaction/) at WHMCS for details on how to use this. The line of code is not necessary if you are only seeing if a user is logged in or not.
+Refer to the documentation at [Interacting with the Database](https://developers.whmcs.com/advanced/db-interaction/) at WHMCS for details on how to use this. This line of code is not necessary if you are only seeing if a user is logged in or not.
 
 WHMCS used Laravel to interact with the database.
 
